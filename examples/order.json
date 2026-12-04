@@ -1,0 +1,26 @@
+{
+  "orderId_restaurant": "DEMO-001",
+  "orderer_restaurant": "Bellissimo Demo",
+  "delivery_time": "2026-12-04 19:30:00",
+  "client": "Portfolio Client",
+  "tel": "0000000000",
+  "address": "Demo address",
+  "email": "demo@example.invalid",
+  "total_price": 20,
+  "ordered_items": [
+    {
+      "product_id": "1002",
+      "product_name": "Demo chicken dish",
+      "restaurant_code": "BEL",
+      "quantity": 2,
+      "notes": "extra vegetables"
+    },
+    {
+      "product_id": "1001",
+      "product_name": "Demo pasta dish",
+      "restaurant_code": "BEL",
+      "quantity": 1,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+*.sqlite
+*.sqlite3
+*.db
+.env
+.env.*
+!.env.example
+*.log
+/tmp/
+/cache/
+/.idea/
+/.vscode/
+/vendor/
